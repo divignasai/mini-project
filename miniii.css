@@ -1,0 +1,274 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f0f9ff;
+    color: #12345a;
+}
+
+/* Navigation Bar */
+header {
+    background-color: white;
+    padding: 20px 8%;
+    box-shadow: 0 2px 10px rgba(0, 100, 200, 0.1);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    color: #0077cc;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #12345a;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #00aaff;
+}
+
+.nav-btn {
+    text-decoration: none;
+    background-color: #0077cc;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+}
+
+/* Home Section */
+.home {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 8%;
+    background: linear-gradient(120deg, #e0f4ff, #b3e5fc);
+}
+
+.home-content {
+    max-width: 550px;
+}
+
+.home-content h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    color: #12345a;
+}
+
+.home-content h1 span {
+    color: #0088dd;
+}
+
+.home-content p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 25px 0;
+    color: #456580;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #0077cc;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 30px;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #004c99;
+    transform: translateY(-3px);
+}
+
+.secondary {
+    background-color: white;
+    color: #0077cc;
+    border: 2px solid #0077cc;
+}
+
+.secondary:hover {
+    background-color: #dff4ff;
+}
+
+/* Home Illustration */
+.circle {
+    width: 350px;
+    height: 350px;
+    background: linear-gradient(135deg, #0088dd, #80d8ff);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 15px 35px rgba(0, 119, 204, 0.2);
+}
+
+.medical {
+    font-size: 130px;
+}
+
+/* Services Section */
+.services {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.services h2,
+.about h2,
+.health h2,
+.contact h2 {
+    font-size: 38px;
+    color: #12345a;
+}
+
+.services h2 span,
+.about h2 span,
+.health h2 span,
+.contact h2 span {
+    color: #0088dd;
+}
+
+.section-text {
+    margin: 15px 0 40px;
+    color: #56758f;
+    font-size: 17px;
+}
+
+.service-container,
+.tips-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.service-box,
+.tip-box {
+    background-color: white;
+    padding: 35px 25px;
+    border-radius: 15px;
+    width: 30%;
+    box-shadow: 0 5px 20px rgba(0, 100, 200, 0.1);
+    transition: 0.3s;
+}
+
+.service-box:hover,
+.tip-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0, 100, 200, 0.2);
+}
+
+.icon {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.service-box h3,
+.tip-box h3 {
+    color: #0077cc;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.service-box p,
+.tip-box p {
+    color: #56758f;
+    line-height: 1.7;
+}
+
+/* About Section */
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 8%;
+    background-color: #dff4ff;
+}
+
+.about-content {
+    width: 50%;
+}
+
+.about-content p {
+    margin: 25px 0;
+    line-height: 1.8;
+    font-size: 17px;
+    color: #456580;
+}
+
+.about-card {
+    background: linear-gradient(135deg, #0077cc, #80d8ff);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 100, 200, 0.2);
+}
+
+.about-card h3 {
+    background-color: white;
+    color: #0077cc;
+    padding: 18px 30px;
+    margin: 15px;
+    border-radius: 10px;
+}
+
+/* Health Tips Section */
+.health {
+    padding: 80px 8%;
+    text-align: center;
+    background-color: #f0f9ff;
+}
+
+/* Contact Section */
+.contact {
+    text-align: center;
+    padding: 80px 8%;
+    background-color: white;
+}
+
+.contact p {
+    margin: 20px 0 30px;
+    font-size: 17px;
+    color: #56758f;
+}
+
+/* Footer */
+footer {
+    background-color: #12345a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer h2 {
+    color: #80d8ff;
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin: 10px;
+}
+
+.disclaimer {
+    font-size: 13px;
+    color: #b3e5fc;
+}
